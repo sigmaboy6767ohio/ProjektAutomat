@@ -44,6 +44,7 @@
             this.bMinus = new System.Windows.Forms.Button();
             this.displejTB = new System.Windows.Forms.RichTextBox();
             this.label1 = new System.Windows.Forms.Label();
+            this.OdebratBTN = new RoundedButton();
             this.SuspendLayout();
             // 
             // Turek
@@ -188,6 +189,20 @@
             this.label1.Text = "CUKR";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
+            // OdebratBTN
+            // 
+            this.OdebratBTN.BackColor = System.Drawing.SystemColors.ControlDarkDark;
+            this.OdebratBTN.BorderRadius = 20;
+            this.OdebratBTN.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.OdebratBTN.ForeColor = System.Drawing.SystemColors.ControlLight;
+            this.OdebratBTN.Location = new System.Drawing.Point(406, 544);
+            this.OdebratBTN.Name = "OdebratBTN";
+            this.OdebratBTN.Size = new System.Drawing.Size(99, 93);
+            this.OdebratBTN.TabIndex = 15;
+            this.OdebratBTN.Text = "ODEBRAT KÁVU";
+            this.OdebratBTN.UseVisualStyleBackColor = false;
+            this.OdebratBTN.Click += new System.EventHandler(this.OdebratBTN_Click);
+            // 
             // AUtomat
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -195,6 +210,7 @@
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.ClientSize = new System.Drawing.Size(913, 649);
+            this.Controls.Add(this.OdebratBTN);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.displejTB);
             this.Controls.Add(this.bMinus);
@@ -235,6 +251,7 @@
         private System.Windows.Forms.Button bMinus;
         private System.Windows.Forms.RichTextBox displejTB;
         private System.Windows.Forms.Label label1;
+        private RoundedButton OdebratBTN;
     }
 }
 
