@@ -29,16 +29,6 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AUtomat));
-            this.Turek = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
             this.tbCukr = new System.Windows.Forms.TextBox();
             this.bPlus = new System.Windows.Forms.Button();
             this.bMinus = new System.Windows.Forms.Button();
@@ -56,101 +46,18 @@
             this.kruhovyRadioButton9 = new KruhovyRadioButton();
             this.kruhovyRadioButton10 = new KruhovyRadioButton();
             this.yberKafe = new System.Windows.Forms.Panel();
+            this.customLabel1 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel2 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel3 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel4 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel5 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel6 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel7 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel8 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel9 = new TvujNazevProjektu.CustomLabel();
+            this.customLabel10 = new TvujNazevProjektu.CustomLabel();
             this.yberKafe.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // Turek
-            // 
-            this.Turek.AutoSize = true;
-            this.Turek.Location = new System.Drawing.Point(509, 121);
-            this.Turek.Name = "Turek";
-            this.Turek.Size = new System.Drawing.Size(35, 13);
-            this.Turek.TabIndex = 0;
-            this.Turek.Text = "Turek";
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(509, 150);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(50, 13);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "Espresso";
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(509, 210);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(52, 13);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Flat white";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(367, 239);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(38, 13);
-            this.label4.TabIndex = 3;
-            this.label4.Text = "Kakao";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(509, 181);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(37, 13);
-            this.label5.TabIndex = 4;
-            this.label5.Text = "Lungo";
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(509, 239);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(51, 13);
-            this.label6.TabIndex = 5;
-            this.label6.Text = "Černý čaj";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(335, 211);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(70, 13);
-            this.label7.TabIndex = 3;
-            this.label7.Text = "Bílá krémová";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(349, 182);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(57, 13);
-            this.label8.TabIndex = 3;
-            this.label8.Text = "Americano";
-            this.label8.Click += new System.EventHandler(this.label8_Click);
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(342, 153);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(64, 13);
-            this.label9.TabIndex = 3;
-            this.label9.Text = "Cappucinno";
-            this.label9.Click += new System.EventHandler(this.label8_Click);
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(375, 123);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(31, 13);
-            this.label10.TabIndex = 3;
-            this.label10.Text = "Latté";
-            this.label10.Click += new System.EventHandler(this.label8_Click);
             // 
             // tbCukr
             // 
@@ -220,7 +127,7 @@
             this.kruhovyRadioButton1.Appearance = System.Windows.Forms.Appearance.Button;
             this.kruhovyRadioButton1.FlatAppearance.BorderSize = 0;
             this.kruhovyRadioButton1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.kruhovyRadioButton1.Location = new System.Drawing.Point(1, 34);
+            this.kruhovyRadioButton1.Location = new System.Drawing.Point(1, 33);
             this.kruhovyRadioButton1.Name = "kruhovyRadioButton1";
             this.kruhovyRadioButton1.Size = new System.Drawing.Size(29, 29);
             this.kruhovyRadioButton1.TabIndex = 16;
@@ -234,7 +141,7 @@
             this.kruhovyRadioButton2.Appearance = System.Windows.Forms.Appearance.Button;
             this.kruhovyRadioButton2.FlatAppearance.BorderSize = 0;
             this.kruhovyRadioButton2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.kruhovyRadioButton2.Location = new System.Drawing.Point(1, 4);
+            this.kruhovyRadioButton2.Location = new System.Drawing.Point(1, 3);
             this.kruhovyRadioButton2.Name = "kruhovyRadioButton2";
             this.kruhovyRadioButton2.Size = new System.Drawing.Size(29, 29);
             this.kruhovyRadioButton2.TabIndex = 16;
@@ -303,7 +210,7 @@
             this.kruhovyRadioButton7.Appearance = System.Windows.Forms.Appearance.Button;
             this.kruhovyRadioButton7.FlatAppearance.BorderSize = 0;
             this.kruhovyRadioButton7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.kruhovyRadioButton7.Location = new System.Drawing.Point(41, 91);
+            this.kruhovyRadioButton7.Location = new System.Drawing.Point(41, 90);
             this.kruhovyRadioButton7.Name = "kruhovyRadioButton7";
             this.kruhovyRadioButton7.Size = new System.Drawing.Size(29, 29);
             this.kruhovyRadioButton7.TabIndex = 16;
@@ -331,7 +238,7 @@
             this.kruhovyRadioButton9.Appearance = System.Windows.Forms.Appearance.Button;
             this.kruhovyRadioButton9.FlatAppearance.BorderSize = 0;
             this.kruhovyRadioButton9.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.kruhovyRadioButton9.Location = new System.Drawing.Point(41, 33);
+            this.kruhovyRadioButton9.Location = new System.Drawing.Point(41, 31);
             this.kruhovyRadioButton9.Name = "kruhovyRadioButton9";
             this.kruhovyRadioButton9.Size = new System.Drawing.Size(29, 29);
             this.kruhovyRadioButton9.TabIndex = 16;
@@ -372,6 +279,136 @@
             this.yberKafe.Size = new System.Drawing.Size(72, 155);
             this.yberKafe.TabIndex = 17;
             // 
+            // customLabel1
+            // 
+            this.customLabel1.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel1.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel1.BorderThickness = 2;
+            this.customLabel1.Location = new System.Drawing.Point(337, 116);
+            this.customLabel1.Name = "customLabel1";
+            this.customLabel1.Size = new System.Drawing.Size(79, 22);
+            this.customLabel1.TabIndex = 18;
+            this.customLabel1.Text = "Latté";
+            this.customLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel1.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel2
+            // 
+            this.customLabel2.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel2.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel2.BorderThickness = 2;
+            this.customLabel2.Location = new System.Drawing.Point(337, 148);
+            this.customLabel2.Name = "customLabel2";
+            this.customLabel2.Size = new System.Drawing.Size(79, 22);
+            this.customLabel2.TabIndex = 18;
+            this.customLabel2.Text = "Cappucinno";
+            this.customLabel2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel2.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel3
+            // 
+            this.customLabel3.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel3.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel3.BorderThickness = 2;
+            this.customLabel3.Location = new System.Drawing.Point(337, 176);
+            this.customLabel3.Name = "customLabel3";
+            this.customLabel3.Size = new System.Drawing.Size(79, 22);
+            this.customLabel3.TabIndex = 18;
+            this.customLabel3.Text = "Americano";
+            this.customLabel3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel3.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel4
+            // 
+            this.customLabel4.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel4.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel4.BorderThickness = 2;
+            this.customLabel4.Location = new System.Drawing.Point(337, 205);
+            this.customLabel4.Name = "customLabel4";
+            this.customLabel4.Size = new System.Drawing.Size(79, 22);
+            this.customLabel4.TabIndex = 18;
+            this.customLabel4.Text = "Bílá krémová";
+            this.customLabel4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel4.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel5
+            // 
+            this.customLabel5.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel5.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel5.BorderThickness = 2;
+            this.customLabel5.Location = new System.Drawing.Point(337, 235);
+            this.customLabel5.Name = "customLabel5";
+            this.customLabel5.Size = new System.Drawing.Size(79, 22);
+            this.customLabel5.TabIndex = 18;
+            this.customLabel5.Text = "Kakao";
+            this.customLabel5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel5.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel6
+            // 
+            this.customLabel6.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel6.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel6.BorderThickness = 2;
+            this.customLabel6.Location = new System.Drawing.Point(500, 117);
+            this.customLabel6.Name = "customLabel6";
+            this.customLabel6.Size = new System.Drawing.Size(79, 22);
+            this.customLabel6.TabIndex = 18;
+            this.customLabel6.Text = "Turek";
+            this.customLabel6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel6.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel7
+            // 
+            this.customLabel7.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel7.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel7.BorderThickness = 2;
+            this.customLabel7.Location = new System.Drawing.Point(500, 149);
+            this.customLabel7.Name = "customLabel7";
+            this.customLabel7.Size = new System.Drawing.Size(79, 22);
+            this.customLabel7.TabIndex = 18;
+            this.customLabel7.Text = "Espresso";
+            this.customLabel7.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel7.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel8
+            // 
+            this.customLabel8.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel8.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel8.BorderThickness = 2;
+            this.customLabel8.Location = new System.Drawing.Point(500, 177);
+            this.customLabel8.Name = "customLabel8";
+            this.customLabel8.Size = new System.Drawing.Size(79, 22);
+            this.customLabel8.TabIndex = 18;
+            this.customLabel8.Text = "Lungo";
+            this.customLabel8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel8.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel9
+            // 
+            this.customLabel9.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel9.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel9.BorderThickness = 2;
+            this.customLabel9.Location = new System.Drawing.Point(500, 206);
+            this.customLabel9.Name = "customLabel9";
+            this.customLabel9.Size = new System.Drawing.Size(79, 22);
+            this.customLabel9.TabIndex = 18;
+            this.customLabel9.Text = "Flat White";
+            this.customLabel9.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel9.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
+            // customLabel10
+            // 
+            this.customLabel10.BackColor = System.Drawing.Color.LightGray;
+            this.customLabel10.BorderColor = System.Drawing.Color.Transparent;
+            this.customLabel10.BorderThickness = 2;
+            this.customLabel10.Location = new System.Drawing.Point(500, 236);
+            this.customLabel10.Name = "customLabel10";
+            this.customLabel10.Size = new System.Drawing.Size(79, 22);
+            this.customLabel10.TabIndex = 18;
+            this.customLabel10.Text = "Černý čaj";
+            this.customLabel10.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.customLabel10.Click += new System.EventHandler(this.customLabel1_Click);
+            // 
             // AUtomat
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -379,6 +416,16 @@
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.ClientSize = new System.Drawing.Size(913, 649);
+            this.Controls.Add(this.customLabel10);
+            this.Controls.Add(this.customLabel5);
+            this.Controls.Add(this.customLabel9);
+            this.Controls.Add(this.customLabel8);
+            this.Controls.Add(this.customLabel4);
+            this.Controls.Add(this.customLabel7);
+            this.Controls.Add(this.customLabel3);
+            this.Controls.Add(this.customLabel6);
+            this.Controls.Add(this.customLabel2);
+            this.Controls.Add(this.customLabel1);
             this.Controls.Add(this.yberKafe);
             this.Controls.Add(this.OdebratBTN);
             this.Controls.Add(this.label1);
@@ -386,16 +433,6 @@
             this.Controls.Add(this.bMinus);
             this.Controls.Add(this.bPlus);
             this.Controls.Add(this.tbCukr);
-            this.Controls.Add(this.label6);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.label10);
-            this.Controls.Add(this.label9);
-            this.Controls.Add(this.label8);
-            this.Controls.Add(this.label7);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.Turek);
             this.DoubleBuffered = true;
             this.Name = "AUtomat";
             this.Text = "Form1";
@@ -407,17 +444,6 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Label Turek;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.Label label10;
         private System.Windows.Forms.TextBox tbCukr;
         private System.Windows.Forms.Button bPlus;
         private System.Windows.Forms.Button bMinus;
@@ -435,6 +461,16 @@
         private KruhovyRadioButton kruhovyRadioButton9;
         private KruhovyRadioButton kruhovyRadioButton10;
         private System.Windows.Forms.Panel yberKafe;
+        private TvujNazevProjektu.CustomLabel customLabel1;
+        private TvujNazevProjektu.CustomLabel customLabel2;
+        private TvujNazevProjektu.CustomLabel customLabel3;
+        private TvujNazevProjektu.CustomLabel customLabel4;
+        private TvujNazevProjektu.CustomLabel customLabel5;
+        private TvujNazevProjektu.CustomLabel customLabel6;
+        private TvujNazevProjektu.CustomLabel customLabel7;
+        private TvujNazevProjektu.CustomLabel customLabel8;
+        private TvujNazevProjektu.CustomLabel customLabel9;
+        private TvujNazevProjektu.CustomLabel customLabel10;
     }
 }
 
