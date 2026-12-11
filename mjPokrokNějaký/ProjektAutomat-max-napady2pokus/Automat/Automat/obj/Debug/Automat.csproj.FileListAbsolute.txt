@@ -8,3 +8,13 @@ C:\Users\matej.jezil\Downloads\ProjektAutomat-max-napady2pokus\ProjektAutomat-ma
 C:\Users\matej.jezil\Downloads\ProjektAutomat-max-napady2pokus\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.csproj.CoreCompileInputs.cache
 C:\Users\matej.jezil\Downloads\ProjektAutomat-max-napady2pokus\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.exe
 C:\Users\matej.jezil\Downloads\ProjektAutomat-max-napady2pokus\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.pdb
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.csproj.AssemblyReference.cache
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.AUtomat.resources
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.Properties.Resources.resources
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.csproj.GenerateResource.cache
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.csproj.CoreCompileInputs.cache
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.exe
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\obj\Debug\Automat.pdb
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\bin\Debug\Automat.exe.config
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\bin\Debug\Automat.exe
+C:\Users\matej.jezil\source\repos\ProjektAutomat\mjPokrokNějaký\ProjektAutomat-max-napady2pokus\Automat\Automat\bin\Debug\Automat.pdb

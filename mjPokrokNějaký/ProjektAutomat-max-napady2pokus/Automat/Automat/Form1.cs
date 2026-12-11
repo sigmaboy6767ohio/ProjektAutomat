@@ -49,5 +49,13 @@ namespace Automat
         {
 
         }
+
+        private async void OdebratBTN_Click(object sender, EventArgs e)
+        {
+            displejTB.Text = "Káva byla odebrána, děkujeme za nákup.";
+            await Task.Delay(4000);
+            Application.Restart();
+
+        }
     }
 }
