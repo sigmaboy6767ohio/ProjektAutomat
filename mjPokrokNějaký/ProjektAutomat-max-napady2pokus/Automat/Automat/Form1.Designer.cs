@@ -45,6 +45,18 @@
             this.displejTB = new System.Windows.Forms.RichTextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.OdebratBTN = new RoundedButton();
+            this.kruhovyRadioButton1 = new KruhovyRadioButton();
+            this.kruhovyRadioButton2 = new KruhovyRadioButton();
+            this.kruhovyRadioButton3 = new KruhovyRadioButton();
+            this.kruhovyRadioButton4 = new KruhovyRadioButton();
+            this.kruhovyRadioButton5 = new KruhovyRadioButton();
+            this.kruhovyRadioButton6 = new KruhovyRadioButton();
+            this.kruhovyRadioButton7 = new KruhovyRadioButton();
+            this.kruhovyRadioButton8 = new KruhovyRadioButton();
+            this.kruhovyRadioButton9 = new KruhovyRadioButton();
+            this.kruhovyRadioButton10 = new KruhovyRadioButton();
+            this.yberKafe = new System.Windows.Forms.Panel();
+            this.yberKafe.SuspendLayout();
             this.SuspendLayout();
             // 
             // Turek
@@ -77,7 +89,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(367, 241);
+            this.label4.Location = new System.Drawing.Point(367, 239);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(38, 13);
             this.label4.TabIndex = 3;
@@ -203,6 +215,163 @@
             this.OdebratBTN.UseVisualStyleBackColor = false;
             this.OdebratBTN.Click += new System.EventHandler(this.OdebratBTN_Click);
             // 
+            // kruhovyRadioButton1
+            // 
+            this.kruhovyRadioButton1.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton1.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton1.Location = new System.Drawing.Point(1, 34);
+            this.kruhovyRadioButton1.Name = "kruhovyRadioButton1";
+            this.kruhovyRadioButton1.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton1.TabIndex = 16;
+            this.kruhovyRadioButton1.TabStop = true;
+            this.kruhovyRadioButton1.Text = "2";
+            this.kruhovyRadioButton1.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton1.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton1_CheckedChanged);
+            // 
+            // kruhovyRadioButton2
+            // 
+            this.kruhovyRadioButton2.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton2.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton2.Location = new System.Drawing.Point(1, 4);
+            this.kruhovyRadioButton2.Name = "kruhovyRadioButton2";
+            this.kruhovyRadioButton2.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton2.TabIndex = 16;
+            this.kruhovyRadioButton2.TabStop = true;
+            this.kruhovyRadioButton2.Text = "1";
+            this.kruhovyRadioButton2.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton2.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton2_CheckedChanged);
+            // 
+            // kruhovyRadioButton3
+            // 
+            this.kruhovyRadioButton3.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton3.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton3.Location = new System.Drawing.Point(1, 62);
+            this.kruhovyRadioButton3.Name = "kruhovyRadioButton3";
+            this.kruhovyRadioButton3.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton3.TabIndex = 16;
+            this.kruhovyRadioButton3.TabStop = true;
+            this.kruhovyRadioButton3.Text = "3";
+            this.kruhovyRadioButton3.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton3.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton3_CheckedChanged);
+            // 
+            // kruhovyRadioButton4
+            // 
+            this.kruhovyRadioButton4.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton4.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton4.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton4.Location = new System.Drawing.Point(1, 91);
+            this.kruhovyRadioButton4.Name = "kruhovyRadioButton4";
+            this.kruhovyRadioButton4.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton4.TabIndex = 16;
+            this.kruhovyRadioButton4.TabStop = true;
+            this.kruhovyRadioButton4.Text = "4";
+            this.kruhovyRadioButton4.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton4.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton4_CheckedChanged);
+            // 
+            // kruhovyRadioButton5
+            // 
+            this.kruhovyRadioButton5.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton5.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton5.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton5.Location = new System.Drawing.Point(1, 120);
+            this.kruhovyRadioButton5.Name = "kruhovyRadioButton5";
+            this.kruhovyRadioButton5.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton5.TabIndex = 16;
+            this.kruhovyRadioButton5.TabStop = true;
+            this.kruhovyRadioButton5.Text = "5";
+            this.kruhovyRadioButton5.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton5.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton5_CheckedChanged);
+            // 
+            // kruhovyRadioButton6
+            // 
+            this.kruhovyRadioButton6.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton6.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton6.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton6.Location = new System.Drawing.Point(41, 120);
+            this.kruhovyRadioButton6.Name = "kruhovyRadioButton6";
+            this.kruhovyRadioButton6.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton6.TabIndex = 16;
+            this.kruhovyRadioButton6.TabStop = true;
+            this.kruhovyRadioButton6.Text = "10";
+            this.kruhovyRadioButton6.UseVisualStyleBackColor = true;
+            // 
+            // kruhovyRadioButton7
+            // 
+            this.kruhovyRadioButton7.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton7.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton7.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton7.Location = new System.Drawing.Point(41, 91);
+            this.kruhovyRadioButton7.Name = "kruhovyRadioButton7";
+            this.kruhovyRadioButton7.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton7.TabIndex = 16;
+            this.kruhovyRadioButton7.TabStop = true;
+            this.kruhovyRadioButton7.Text = "9";
+            this.kruhovyRadioButton7.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton7.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton7_CheckedChanged);
+            // 
+            // kruhovyRadioButton8
+            // 
+            this.kruhovyRadioButton8.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton8.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton8.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton8.Location = new System.Drawing.Point(41, 61);
+            this.kruhovyRadioButton8.Name = "kruhovyRadioButton8";
+            this.kruhovyRadioButton8.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton8.TabIndex = 16;
+            this.kruhovyRadioButton8.TabStop = true;
+            this.kruhovyRadioButton8.Text = "8";
+            this.kruhovyRadioButton8.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton8.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton8_CheckedChanged);
+            // 
+            // kruhovyRadioButton9
+            // 
+            this.kruhovyRadioButton9.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton9.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton9.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton9.Location = new System.Drawing.Point(41, 33);
+            this.kruhovyRadioButton9.Name = "kruhovyRadioButton9";
+            this.kruhovyRadioButton9.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton9.TabIndex = 16;
+            this.kruhovyRadioButton9.TabStop = true;
+            this.kruhovyRadioButton9.Text = "7";
+            this.kruhovyRadioButton9.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton9.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton9_CheckedChanged);
+            // 
+            // kruhovyRadioButton10
+            // 
+            this.kruhovyRadioButton10.Appearance = System.Windows.Forms.Appearance.Button;
+            this.kruhovyRadioButton10.FlatAppearance.BorderSize = 0;
+            this.kruhovyRadioButton10.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.kruhovyRadioButton10.Location = new System.Drawing.Point(41, 3);
+            this.kruhovyRadioButton10.Name = "kruhovyRadioButton10";
+            this.kruhovyRadioButton10.Size = new System.Drawing.Size(29, 29);
+            this.kruhovyRadioButton10.TabIndex = 16;
+            this.kruhovyRadioButton10.TabStop = true;
+            this.kruhovyRadioButton10.Text = "6";
+            this.kruhovyRadioButton10.UseVisualStyleBackColor = true;
+            this.kruhovyRadioButton10.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton10_CheckedChanged);
+            // 
+            // yberKafe
+            // 
+            this.yberKafe.BackColor = System.Drawing.Color.Transparent;
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton6);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton10);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton1);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton9);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton2);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton3);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton8);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton4);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton5);
+            this.yberKafe.Controls.Add(this.kruhovyRadioButton7);
+            this.yberKafe.Location = new System.Drawing.Point(422, 112);
+            this.yberKafe.Name = "yberKafe";
+            this.yberKafe.Size = new System.Drawing.Size(72, 155);
+            this.yberKafe.TabIndex = 17;
+            // 
             // AUtomat
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -210,6 +379,7 @@
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.ClientSize = new System.Drawing.Size(913, 649);
+            this.Controls.Add(this.yberKafe);
             this.Controls.Add(this.OdebratBTN);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.displejTB);
@@ -229,6 +399,8 @@
             this.DoubleBuffered = true;
             this.Name = "AUtomat";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.AUtomat_Load);
+            this.yberKafe.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -252,6 +424,17 @@
         private System.Windows.Forms.RichTextBox displejTB;
         private System.Windows.Forms.Label label1;
         private RoundedButton OdebratBTN;
+        private KruhovyRadioButton kruhovyRadioButton1;
+        private KruhovyRadioButton kruhovyRadioButton2;
+        private KruhovyRadioButton kruhovyRadioButton3;
+        private KruhovyRadioButton kruhovyRadioButton4;
+        private KruhovyRadioButton kruhovyRadioButton5;
+        private KruhovyRadioButton kruhovyRadioButton6;
+        private KruhovyRadioButton kruhovyRadioButton7;
+        private KruhovyRadioButton kruhovyRadioButton8;
+        private KruhovyRadioButton kruhovyRadioButton9;
+        private KruhovyRadioButton kruhovyRadioButton10;
+        private System.Windows.Forms.Panel yberKafe;
     }
 }
 

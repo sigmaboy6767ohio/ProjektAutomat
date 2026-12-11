@@ -57,5 +57,60 @@ namespace Automat
             Application.Restart();
 
         }
+
+        private void roundedButton4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton7_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton8_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton9_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton10_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton2_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton1_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton3_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton4_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kruhovyRadioButton5_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void AUtomat_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
