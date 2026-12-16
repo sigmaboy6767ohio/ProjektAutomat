@@ -95,6 +95,7 @@
             this.displejTB.Size = new System.Drawing.Size(169, 70);
             this.displejTB.TabIndex = 13;
             this.displejTB.Text = "";
+            this.displejTB.TextChanged += new System.EventHandler(this.displejTB_TextChanged);
             // 
             // label1
             // 
@@ -134,7 +135,6 @@
             this.kruhovyRadioButton1.TabStop = true;
             this.kruhovyRadioButton1.Text = "2";
             this.kruhovyRadioButton1.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton1.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton1_CheckedChanged);
             // 
             // kruhovyRadioButton2
             // 
@@ -148,7 +148,7 @@
             this.kruhovyRadioButton2.TabStop = true;
             this.kruhovyRadioButton2.Text = "1";
             this.kruhovyRadioButton2.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton2.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton2_CheckedChanged);
+
             // 
             // kruhovyRadioButton3
             // 
@@ -162,7 +162,7 @@
             this.kruhovyRadioButton3.TabStop = true;
             this.kruhovyRadioButton3.Text = "3";
             this.kruhovyRadioButton3.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton3.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton3_CheckedChanged);
+
             // 
             // kruhovyRadioButton4
             // 
@@ -176,7 +176,7 @@
             this.kruhovyRadioButton4.TabStop = true;
             this.kruhovyRadioButton4.Text = "4";
             this.kruhovyRadioButton4.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton4.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton4_CheckedChanged);
+
             // 
             // kruhovyRadioButton5
             // 
@@ -190,7 +190,7 @@
             this.kruhovyRadioButton5.TabStop = true;
             this.kruhovyRadioButton5.Text = "5";
             this.kruhovyRadioButton5.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton5.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton5_CheckedChanged);
+
             // 
             // kruhovyRadioButton6
             // 
@@ -217,7 +217,7 @@
             this.kruhovyRadioButton7.TabStop = true;
             this.kruhovyRadioButton7.Text = "9";
             this.kruhovyRadioButton7.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton7.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton7_CheckedChanged);
+
             // 
             // kruhovyRadioButton8
             // 
@@ -231,7 +231,6 @@
             this.kruhovyRadioButton8.TabStop = true;
             this.kruhovyRadioButton8.Text = "8";
             this.kruhovyRadioButton8.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton8.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton8_CheckedChanged);
             // 
             // kruhovyRadioButton9
             // 
@@ -245,7 +244,6 @@
             this.kruhovyRadioButton9.TabStop = true;
             this.kruhovyRadioButton9.Text = "7";
             this.kruhovyRadioButton9.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton9.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton9_CheckedChanged);
             // 
             // kruhovyRadioButton10
             // 
@@ -259,7 +257,6 @@
             this.kruhovyRadioButton10.TabStop = true;
             this.kruhovyRadioButton10.Text = "6";
             this.kruhovyRadioButton10.UseVisualStyleBackColor = true;
-            this.kruhovyRadioButton10.CheckedChanged += new System.EventHandler(this.kruhovyRadioButton10_CheckedChanged);
             // 
             // yberKafe
             // 
@@ -290,7 +287,6 @@
             this.customLabel1.TabIndex = 18;
             this.customLabel1.Text = "Latté";
             this.customLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel1.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel2
             // 
@@ -303,7 +299,6 @@
             this.customLabel2.TabIndex = 18;
             this.customLabel2.Text = "Cappucinno";
             this.customLabel2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel2.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel3
             // 
@@ -316,7 +311,6 @@
             this.customLabel3.TabIndex = 18;
             this.customLabel3.Text = "Americano";
             this.customLabel3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel3.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel4
             // 
@@ -329,8 +323,6 @@
             this.customLabel4.TabIndex = 18;
             this.customLabel4.Text = "Bílá krémová";
             this.customLabel4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel4.Click += new System.EventHandler(this.customLabel1_Click);
-            // 
             // customLabel5
             // 
             this.customLabel5.BackColor = System.Drawing.Color.LightGray;
@@ -342,7 +334,6 @@
             this.customLabel5.TabIndex = 18;
             this.customLabel5.Text = "Kakao";
             this.customLabel5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel5.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel6
             // 
@@ -355,7 +346,6 @@
             this.customLabel6.TabIndex = 18;
             this.customLabel6.Text = "Turek";
             this.customLabel6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel6.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel7
             // 
@@ -368,7 +358,6 @@
             this.customLabel7.TabIndex = 18;
             this.customLabel7.Text = "Espresso";
             this.customLabel7.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel7.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel8
             // 
@@ -381,7 +370,6 @@
             this.customLabel8.TabIndex = 18;
             this.customLabel8.Text = "Lungo";
             this.customLabel8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel8.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel9
             // 
@@ -394,7 +382,6 @@
             this.customLabel9.TabIndex = 18;
             this.customLabel9.Text = "Flat White";
             this.customLabel9.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel9.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // customLabel10
             // 
@@ -407,7 +394,6 @@
             this.customLabel10.TabIndex = 18;
             this.customLabel10.Text = "Černý čaj";
             this.customLabel10.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.customLabel10.Click += new System.EventHandler(this.customLabel1_Click);
             // 
             // AUtomat
             // 
@@ -436,7 +422,6 @@
             this.DoubleBuffered = true;
             this.Name = "AUtomat";
             this.Text = "Form1";
-            this.Load += new System.EventHandler(this.AUtomat_Load);
             this.yberKafe.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();

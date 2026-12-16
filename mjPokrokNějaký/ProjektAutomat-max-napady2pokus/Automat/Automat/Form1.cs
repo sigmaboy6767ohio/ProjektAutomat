@@ -12,9 +12,22 @@ namespace Automat
 {
     public partial class AUtomat : Form
     {
+        //sfdgsdgsdf
+        private RadioButton[] vyberovaTlacitka;
+
         public AUtomat()
         {
             InitializeComponent();
+
+            vyberovaTlacitka = new RadioButton[]
+            {
+                kruhovyRadioButton1,kruhovyRadioButton2,kruhovyRadioButton3,kruhovyRadioButton4,kruhovyRadioButton5,kruhovyRadioButton6,
+                kruhovyRadioButton7,kruhovyRadioButton8,kruhovyRadioButton9,kruhovyRadioButton10,
+            };
+            for (int i = 0; i < vyberovaTlacitka.Length; i++)
+            {
+                vyberovaTlacitka[i].Tag = 5 + (i + 1) * 10;
+            }
         }
 
         private void label8_Click(object sender, EventArgs e)
@@ -58,99 +71,16 @@ namespace Automat
 
         }
 
-        private void roundedButton4_Click(object sender, EventArgs e)
+        private void displejTB_TextChanged(object sender, EventArgs e)
         {
-
+            
         }
-
-        private void kruhovyRadioButton7_CheckedChanged(object sender, EventArgs e)
+        private void Tlacitko_CheckedChanged(object sender, EventArgs e)
         {
-
-        }
-
-        private void kruhovyRadioButton8_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void kruhovyRadioButton9_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void kruhovyRadioButton10_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void kruhovyRadioButton2_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void kruhovyRadioButton1_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void kruhovyRadioButton3_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void kruhovyRadioButton4_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void kruhovyRadioButton5_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void AUtomat_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void Turek_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label7_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label4_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label6_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label3_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void customLabel1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label5_Click(object sender, EventArgs e)
-        {
-
+            foreach (var item in vyberov)
+            {
+                
+            }
         }
     }
 }
